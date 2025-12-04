@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #0a1a2a; color: white; }
+header, section { padding: 40px; }
+h1, h2 { color: #4ccfff; }
+ul li { margin: 8px 0; }
+footer { text-align: center; padding: 20px; background: #000; }
